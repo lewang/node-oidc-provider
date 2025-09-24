@@ -1,5 +1,12 @@
 export default {
   clients: [
+    {
+      client_id: 'test_client_1',
+      client_secret: 'super_secret_123',
+      grant_types: ['refresh_token', 'authorization_code'],
+      redirect_uris: ['http://localhost:5008/callback'],
+      response_types: ['code'],
+    },
     // {
     //   client_id: 'oidcCLIENT',
     //   client_secret: '...',
